@@ -1,0 +1,19 @@
+{
+    "servers": {
+        "stdio-coordinate-server": {
+            "type": "stdio",
+            "command": "dotnet",
+            "args": [
+                "run",
+                "--project",
+                "C:/Workspace/ai/StdioCoordinateServer/StdioCoordinateServer.csproj"
+            ]
+        }, 
+        "streamable-http-geocoding-server": {
+            "type": "http",
+            "url": "http://localhost:5073"
+        }
+        
+    },
+    "inputs": []
+}

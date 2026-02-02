@@ -1,0 +1,6 @@
+@StreamableHttpGeocodingServer_HostAddress = http://localhost:5073
+
+GET {{StreamableHttpGeocodingServer_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
